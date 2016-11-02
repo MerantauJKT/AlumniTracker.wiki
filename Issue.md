@@ -15,15 +15,19 @@ Issue merupakan cara untuk melaporkan masalah baik itu bug, feature, dsb. Sehing
 
 ### Arti Label
 - Bug
+
 Label ini digunakan untuk menandai issue yang berhubungan dengan bug. Pada issue yang berlabel ini perlu ditambahkan "Step to Reproduce" pada description. "Step to Reproduce" merupakan langkah-langkah yang dilakukan untuk memunculkan lagi bug yang telah ditemukan.
 
 - Documentation
+
 Label ini digunakan untuk menandai issue yang tujuannya murni dokumentasi. Output yang diharapkan dari issue dengan label ini adalah adanya dokumentasi yang bisa dijadikan patokan untuk pengembangan kedepannya.
 
 - Environment
+
 Label ini digunakan untuk menandai issue yang berkaitan dengan pengaturan environment. Baik software maupun hardware. Local maupun cloud. Seperti penambahan library, plugin, dsb.
 
 - Feature
+
 Label ini digunakan untuk menandai issue yang berkaitan dengan pengembangan fitur, baik itu memulai fitur baru atau perbaikan dan pengembangan fitur yang sudah ada.
 
 
