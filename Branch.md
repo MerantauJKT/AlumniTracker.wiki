@@ -23,4 +23,8 @@ Pada repo ini kita memiliki 4 jenis branch.
 
 4. Hotfix
 
-    Branch ini dibuat dari branch master. Branch ini digunakan untuk mengerjakan isu yang berhubungan dengan Release Candidate (RC). Format nama yang digunakan adalah Hotfix-Nomor_Release
+    Branch ini dibuat dari branch master. Branch ini digunakan untuk mengerjakan isu yang berhubungan dengan Release Candidate (RC). Format nama yang digunakan adalah 
+    
+    ````
+    Hotfix-Nomor_Release
+    ````
