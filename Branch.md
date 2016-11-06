@@ -13,11 +13,11 @@ Pada repo ini kita memiliki 4 jenis branch.
 
     Branch topic dibuat dari branch development. Branch ini digunakan untuk mengerjakan feature atau bug. Sehingga penamaan branch ini memliki pola. 
 
-Pola yang akan digunakan yaitu:
+    Pola yang akan digunakan yaitu:
 
-````
-tipe_topic/nama_task
-````
+    ````
+    tipe_topic/nama_task
+    ````
 
     Contoh: Kita akan mengerjakan sebuah task dengan nama Login page. Login page ini merupakan sebuah feature. Maka, nama branch topic yang kita buat adalah feature/login_page.
 
