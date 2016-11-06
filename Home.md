@@ -5,7 +5,7 @@
 4. Masuk kedalam directory menggunakan cmd. Jalankan 
 
 ````
-    npm install
+    > npm install
 ````
 
 5. Mulai ngoding dari local. Have fun guys!
