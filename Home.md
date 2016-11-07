@@ -4,8 +4,8 @@
 3. Clone repo dari https://github.com/MerantauJKT/AlumniTracker.git !
 4. Masuk kedalam directory menggunakan cmd. Jalankan 
 
-````
+    ````
     > npm install
-````
+    ````
 
 5. Mulai ngoding dari local. Have fun guys!
