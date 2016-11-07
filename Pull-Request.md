@@ -1,5 +1,5 @@
 ### Tujuan
-Pull Request (PR) berguna untuk meminta dilakukan merging antara 1 branch ke branch lainnya. Biasanya merging dilakukan apabila sebuah task telah selesai dikerjakan.
+Pull Request (PR) berguna untuk meminta penggabungan antara 1 branch ke branch lainnya. Biasanya merging dilakukan apabila sebuah task telah selesai dikerjakan.
 
 ### Cara Membuat PR
 * Masuk ke tab PR, klik tombol "New Pull Request"
